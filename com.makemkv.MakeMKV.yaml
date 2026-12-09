@@ -45,8 +45,8 @@ modules:
       - install -Dp -m 644 License.txt --target-directory=/app/share/licenses/com.makemkv.MakeMKV
     sources:
       - type: archive
-        url: https://www.makemkv.com/download/makemkv-oss-2.0.0.tar.gz
-        sha256: 435316b2d219eb48c880526557addd076b5f5e6de5171424c7651f9cac95b161
+        url: https://www.makemkv.com/download/makemkv-oss-2.1.0.tar.gz
+        sha256: 352123e47030b2445817900f4553940935e973490831e5bae10dc724903f3161
         x-checker-data:
           type: html
           url: https://www.makemkv.com/download
@@ -65,8 +65,8 @@ modules:
       - install -Dp -m 644 src/eula_en_linux.txt --target-directory=/app/share/licenses/com.makemkv.MakeMKV
     sources:
       - type: archive
-        url: https://www.makemkv.com/download/makemkv-bin-2.0.0.tar.gz
-        sha256: f1265e74875a186efdfbbbec7459a64e969033515e53cbc4d805f0a374f0a124
+        url: https://www.makemkv.com/download/makemkv-bin-2.1.0.tar.gz
+        sha256: 4f8b9d23bca6721193faf65be88acfa02513a7a683cb4deaf87cf17170c51b79
         x-checker-data:
           type: html
           url: https://www.makemkv.com/download
