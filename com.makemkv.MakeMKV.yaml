@@ -34,7 +34,8 @@ modules:
   - name: makemkv-oss
     buildsystem: autotools
     build-options:
-      cflags: -D__GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_LIMIT_MACROS -D __STDC_FORMAT_MACROS
+      # MakeMKV 2.1.0 broke aliasing, see https://forum.makemkv.com/forum/viewtopic.php?p=209554
+      cflags: -D__GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_LIMIT_MACROS -D __STDC_FORMAT_MACROS -fno-strict-aliasing
     config-opts:
       - --enable-allcodecs
     make-install-args:
